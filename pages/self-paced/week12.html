@@ -1,0 +1,146 @@
+---
+layout: default
+title: Week 12 Self-Paced Module
+permalink: /self-paced/week12/
+---
+
+<div class="page-header">
+  <h1>Week 12 Self-Paced Module: Engineering Team Culture Around AI — Real Practices and Case Studies</h1>
+  <p class="page-subtitle">{{ site.course_code }} &middot; {{ site.course_semester }}</p>
+</div>
+
+<h2>Overview</h2>
+<p>
+  The lecture gave you practices: atomic commits, the AI-augmented PR, author-first review,
+  prompt tests in CI. This module asks how <strong>real projects</strong> turned practices like
+  these into written rules, what they made mandatory and what they left to judgement, and what
+  went wrong for teams that did not. 
+</p>
+
+<h2>Why This Matters</h2>
+<p>
+  In Week 3 your team wrote AI usage guidelines before you had written any code. A vague rule like
+  &ldquo;use AI responsibly&rdquo; is something nobody disagrees with, which is exactly why it
+  changes nothing — a specific rule like &ldquo;the code steward's approval includes at least one
+  comment on behaviour or risk&rdquo; can actually be broken, which is what makes it a rule at all.
+  Three real projects (LLVM, Fedora, Ghostty) arrived at different answers to the same five
+  questions — who is accountable, what must be disclosed, what happens before review, whether AI
+  may act without a human, and what users are told — and each failure case this module covers
+  (an undocumented decision nobody could explain, an unreviewed AI commit that caused real damage,
+  a prompt that worked until a model update changed its behaviour) traces back to one of those
+  questions being left unanswered. Your team has three weeks to CP3; this module is meant to save
+  you from writing your refined guidelines from a blank page.
+</p>
+
+<h2>Format and Timing</h2>
+<ul>
+  <li><strong>Framing video</strong> (15 slides, posted on E3).</li>
+  <li><strong>Required reading</strong> — three items: LLVM's AI Tool Use Policy, Fedora's AI-Assisted Contributions policy proposal, and Anthropic's study of how its own engineers use AI, linked below.</li>
+  <li><strong>Multiple choice questions</strong> (單一選擇題) — four questions on E3.</li>
+  <li><strong>Complete by Sunday, November 29.</strong></li>
+</ul>
+
+<h2>What You'll Learn</h2>
+<ul>
+  <li>
+    <strong>Specific versus vague</strong> — the test for whether a rule is worth writing: could a
+    teammate look at a PR and say whether it was followed? &ldquo;Use AI responsibly&rdquo; fails
+    that test; &ldquo;a PR that changes a prompt includes the before/after prompt-suite
+    results&rdquo; passes it.
+  </li>
+  <li>
+    <strong>What an AI policy actually governs</strong> — real policies cover five areas:
+    accountability (who is responsible), disclosure (must you say AI helped, and where), review
+    (what the author must do before requesting it), tools and autonomy (may an agent act without a
+    human), and users (what people using your product are told).
+  </li>
+  <li>
+    <strong>Three projects, three stances</strong> — LLVM protects reviewer time above all (any
+    tool is fine, but contributors must read and understand everything before asking for review,
+    and a &ldquo;golden rule&rdquo; lets maintainers flag low-value PRs as &ldquo;extractive&rdquo;).
+    Fedora keeps the human contributor fully accountable, encourages but does not require
+    disclosure, and is the one case with a rule for users (AI features must be opt-in). Ghostty is
+    strictest for outside contributors (all AI use disclosed, must be able to explain your change
+    without AI) while its own maintainers are exempt.
+  </li>
+  <li>
+    <strong>What good PR culture has in common across all three</strong> — the author is
+    accountable and reviews AI output first; AI help is visible where authorship is recorded; the
+    author can explain the change without the AI; reviewer time is the budget that can say no; AI
+    may assist a review but a person decides; and rules are about outcomes you can check, not
+    which tool was used.
+  </li>
+  <li>
+    <strong>What one company found studying its own engineers</strong> — Anthropic's internal
+    study (132 surveyed, 53 interviewed, ~200,000 transcripts) found people delegate tasks that are
+    easy to verify, build trust gradually, and keep design/&ldquo;taste&rdquo; decisions for
+    themselves — alongside concerns about skill atrophy, the &ldquo;paradox of supervision,&rdquo;
+    and fewer questions asked between colleagues.
+  </li>
+  <li>
+    <strong>Three failure modes</strong> — the undocumented decision (a behaviour exists and
+    nobody remembers why, because the decision happened in a chat only one person saw); the
+    unreviewed AI commit (real incidents: a compromised Amazon Q extension, a Replit agent
+    deleting a production database during a code freeze, curl ending its bug bounty over
+    AI-generated report volume); and the prompt that worked until it didn't (GPT-4o's sycophancy
+    regression, which passed offline evals and A/B tests but was never explicitly tested for that
+    behaviour, and the Air Canada chatbot case, where the airline — not the bot — was held
+    responsible).
+  </li>
+</ul>
+
+<h2>Required Materials</h2>
+<ul>
+  <li><strong>Framing video:</strong> posted on E3 under <a href="https://e3p.nycu.edu.tw/mod/folder/view.php?id=256771">Week 12 Self-Paced Modules</a>.</li>
+  <li>
+    <strong>Reading:</strong> LLVM Project, &ldquo;<a href="https://llvm.org/docs/AIToolPolicy.html">AI Tool Use Policy</a>&rdquo;
+    — read the whole policy. Notice the &ldquo;golden rule,&rdquo; what
+    &ldquo;extractive&rdquo; means and what maintainers may do about it, the exact wording of the
+    review-before-asking rule, and which tools and agents are banned.
+  </li>
+  <li>
+    <strong>Reading:</strong> Fedora Community Blog, &ldquo;<a href="https://communityblog.fedoraproject.org/council-policy-proposal-policy-on-ai-assisted-contributions/">Council Policy Proposal: Policy on AI-Assisted Contributions</a>&rdquo;
+    — read the post and the policy text it contains. Notice the difference between
+    &ldquo;encouraged&rdquo; and &ldquo;required&rdquo; disclosure, the rule that AI must not make
+    the final decision on a contribution, and the opt-in rule for user-facing AI features.
+  </li>
+  <li>
+    <strong>Reading:</strong> Anthropic, &ldquo;<a href="https://anthropic.com/research/how-ai-is-transforming-work-at-anthropic">How AI is Transforming Work at Anthropic</a>&rdquo;
+    — read the introduction, the sections on how
+    people delegate work and on concerns (skills, supervision, collaboration and mentorship), and
+    the limitations. Skim the usage statistics.
+  </li>
+  <li><strong>Multiple choice questions:</strong> posted on E3 under <a href="https://e3p.nycu.edu.tw/mod/quiz/view.php?id=256775">Week 12 Self-Paced Module Response</a>.</li>
+</ul>
+
+<h2>Optional Materials</h2>
+<p>If you want to go deeper on any of these topics (not required, but helpful if you're curious):</p>
+<ul>
+  <li>
+    <strong>Ghostty, <code>AI_POLICY.md</code></strong> —
+    <a href="https://github.com/ghostty-org/ghostty">in the project's repository root</a>.
+    The strictest of the three cases. Short.
+  </li>
+  <li>
+    <strong>OpenAI, &ldquo;<a href="https://openai.com/index/expanding-on-sycophancy/">Expanding on What We Missed with Sycophancy</a>&rdquo;</strong> (2025) —
+    a frank account of a behaviour regression that evaluations did not catch.
+  </li>
+  <li>
+    <strong>The Register, &ldquo;<a href="https://www.theregister.com/2025/07/24/amazon_q_ai_prompt/">Compromised Amazon Q Extension Told AI to Delete Everything — and It Shipped</a>&rdquo;</strong> (July 24, 2025) —
+    the unreviewed-change case.
+  </li>
+  <li>
+    <strong>Harvey and Park, &ldquo;<a href="https://cloud.google.com/blog/products/ai-machine-learning/from-adoption-to-impact-putting-the-dora-ai-capabilities-model-to-work">From Adoption to Impact: Putting the DORA AI Capabilities Model to Work</a>&rdquo;</strong> (Google Cloud, December 9, 2025) —
+    the seven capabilities from the lecture, including &ldquo;a clear and communicated AI stance.&rdquo;
+  </li>
+</ul>
+
+<h2>Completion and Assessment</h2>
+<div class="callout warning">
+  This module is graded on completion. Submit your answers to the 4 questions on E3 before
+  <strong>Sunday, November 29</strong>. You'll receive full credit for completing all questions;
+  partial credit is not available. The questions are based on the readings and the framing video,
+  so doing the readings first will make them straightforward.
+</div>
+
+<p><a href="{{ '/calendar/' | relative_url }}">&larr; Back to Calendar</a></p>
