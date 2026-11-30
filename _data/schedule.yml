@@ -162,9 +162,9 @@
   status: normal
   topic: "When is an agent the right tool, and how do you build one you can trust?"
   topic_url: ""
-  slides_url: ""
+  slides_url: "https://e3p.nycu.edu.tw/mod/folder/view.php?id=258497"
   lab: "Minimum viable agent"
-  lab_url: ""
+  lab_url: "/labs/week13/"
   self_paced: "How engineers use agents in production"
   assigned: ""
   due: '<a href="/assignments/a2/">Assignment 2</a> (12%, due Dec 4)'
