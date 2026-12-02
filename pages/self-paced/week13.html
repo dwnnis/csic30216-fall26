@@ -1,0 +1,137 @@
+---
+layout: default
+title: Week 13 Self-Paced Module
+permalink: /self-paced/week13/
+---
+
+<div class="page-header">
+  <h1>Week 13 Self-Paced Module: Agents in Production — A Design Review</h1>
+  <p class="page-subtitle">{{ site.course_code }} &middot; {{ site.course_semester }}</p>
+</div>
+
+<h2>Overview</h2>
+<p>
+  The lecture gave you four design decisions for an agent: <strong>when it stops, who approves,
+  what it can touch, and what the user sees when it fails.</strong> This module reads three real
+  write-ups from 2026 with those decisions as a lens, plus two more questions: <strong>why is it an
+  agent at all, and how do they know it works?</strong>
+</p>
+
+<h2>Why This Matters</h2>
+<p>
+  Agent frameworks and tutorials show the happy path. Engineering write-ups show decisions and
+  their costs, and security disclosures show what happens when a decision was never made. In the
+  two attacks this module covers (Clinejection and &ldquo;Comment and Control&rdquo;), nobody had
+  deliberately decided who approves the agent's actions or what it is allowed to touch; in the
+  write-ups from a team that ships agents, those are the first things described. That is the
+  difference between an agent you can trust and one you hope works. Two of the readings come from a
+  company that sells agents, which gives them a reason to sound confident, so notice when they
+  report their own failures and error rates; those are the most useful parts.
+</p>
+
+<h2>Format and Timing</h2>
+<ul>
+  <li><strong>Framing video</strong> (15 slides, posted on E3).</li>
+  <li><strong>Required reading</strong> — three items: Anthropic's guide to evaluating agents, Snyk's account of the Clinejection attack, and Anthropic's write-up on how it contains its agents, linked below.</li>
+  <li><strong>Multiple choice questions</strong> (單一選擇題) — four questions on E3.</li>
+  <li><strong>Complete by Sunday, December 6, 23:59.</strong></li>
+</ul>
+
+<h2>What You'll Learn</h2>
+<ul>
+  <li>
+    <strong>A six-question design review</strong> — a lens for reading any description of an agent
+    system: <em>Why an agent?</em> (could the steps be written down in advance?) <em>When does it
+    stop?</em> <em>Who approves what?</em> <em>What can it touch?</em> <em>What does the user see
+    when it fails?</em> <em>How do they know it works?</em> Keep this list next to you while you
+    read; the gaps in each write-up are as interesting as the answers.
+  </li>
+  <li>
+    <strong>How a team that ships agents tests them</strong> — tasks, trials, graders, transcripts
+    and outcomes, where the outcome is the final state of the environment, not what the agent says
+    it did. Capability evals (a hill to climb) versus regression evals (should sit near 100%), and
+    pass@k (at least one of k succeeds) versus pass^k (all k succeed): 75% per trial is only about
+    42% for three in a row.
+  </li>
+  <li>
+    <strong>When the suite misses</strong> — in April 2026, one line of system prompt and two other
+    overlapping changes made Claude Code worse for days despite reviews and tests. The lesson is not
+    &ldquo;evals don't work&rdquo;, but &ldquo;every prompt change goes through the suite, and you
+    roll out slowly enough to notice&rdquo;.
+  </li>
+  <li>
+    <strong>A real prompt-injection attack, read as a design review</strong> — in Clinejection, an
+    issue-triage agent that anyone could trigger, with Bash, Write and Edit on a CI runner, read an
+    attacker's issue title as instructions; the result was an unauthorised release on npm for about
+    eight hours. The same pattern hit three vendors' agents in GitHub Actions in April 2026:
+    &ldquo;the runtime is the blast radius&rdquo;.
+  </li>
+  <li>
+    <strong>Contain first, then steer</strong> — users approved about 93% of permission prompts, so
+    approval had become a reflex. Containment (sandboxes, credentials kept outside, network denied by
+    default) holds whatever the model decides; instructions, classifiers and human approval are
+    layers on top. Isolation should match the user's capacity for oversight.
+  </li>
+  <li>
+    <strong>How engineers actually run agents</strong> — mostly single agents, watched and limited;
+    the benefit is still hard to measure cleanly; and review capacity, not model capability, is the
+    constraint that matters most. Sometimes a bigger harness earns its cost, but every component
+    &ldquo;encodes an assumption about what the model can't do on its own&rdquo;.
+  </li>
+</ul>
+
+<h2>Required Materials</h2>
+<ul>
+  <li><strong>Framing video:</strong> posted on E3 under <a href="https://e3p.nycu.edu.tw/mod/folder/view.php?id=259631">Week 13 Self-Paced Modules</a>.</li>
+  <li>
+    <strong>Reading:</strong> Anthropic Engineering, &ldquo;<a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents">Demystifying Evals for AI Agents</a>&rdquo; (January 9, 2026)
+    — read the definitions, the three types of graders, pass@k vs pass^k, capability vs regression
+    evals, and the advice on how to start and on reading transcripts. Skim the product examples.
+    Notice the difference between a transcript and an outcome, and the &ldquo;20&ndash;50
+    tasks&rdquo; starting point: it's within reach for a student team.
+  </li>
+  <li>
+    <strong>Reading:</strong> Snyk, &ldquo;<a href="https://snyk.io/blog/cline-supply-chain-attack-prompt-injection-github-actions">How &lsquo;Clinejection&rsquo; Turned an AI Bot into a Supply Chain Attack</a>&rdquo; (2026)
+    — read the whole post. While reading, fill in the six-question design review for the triage
+    agent, and mark the earliest point where one design decision would have stopped the chain.
+  </li>
+  <li>
+    <strong>Reading:</strong> Anthropic Engineering, &ldquo;<a href="https://www.anthropic.com/research/how-we-contain-claude">How We Contain Claude Across Products</a>&rdquo; (May 25, 2026)
+    — read the introduction, the sections on sandboxing, credentials and network access, and the
+    limitations. Skim the product-by-product details. Notice which defences hold &ldquo;whatever the
+    model decides&rdquo;.
+  </li>
+  <li><strong>Multiple choice questions:</strong> posted on E3 under <a href="https://e3p.nycu.edu.tw/mod/quiz/view.php?id=259630">Week 13 Self-Paced Module Response</a>.</li>
+</ul>
+
+<h2>Optional Materials</h2>
+<p>If you want to go deeper on any of these topics (not required, but helpful if you're curious):</p>
+<ul>
+  <li>
+    <strong>Anthropic Engineering, &ldquo;<a href="https://www.anthropic.com/research/april-23-postmortem">An Update on Recent Claude Code Quality Reports</a>&rdquo;</strong> (April 23, 2026) —
+    the postmortem on three changes, including one prompt line, that evals and reviews did not catch.
+  </li>
+  <li>
+    <strong>Anthropic Engineering, &ldquo;<a href="https://www.anthropic.com/research/claude-code-auto-mode">How We Built Claude Code Auto Mode</a>&rdquo;</strong> (March 25, 2026) —
+    an automatic checkpoint for risky actions, with its error rates and examples of
+    &ldquo;overeager&rdquo; actions.
+  </li>
+  <li>
+    <strong>Anthropic Engineering, &ldquo;<a href="https://www.anthropic.com/research/harness-design-long-running-apps">Harness Design for Long-Running Application Development</a>&rdquo;</strong> (March 24, 2026) —
+    the cost and value of a bigger harness, and why self-evaluation is too generous.
+  </li>
+  <li>
+    <strong>Stack Overflow, &ldquo;<a href="https://stackoverflow.blog/2026/05/27/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work">Agents on a Leash: Agentic AI Remains Mostly Single-Agent and Monitored at Work</a>&rdquo;</strong> (May 27, 2026) —
+    how developers actually use agents at work.
+  </li>
+</ul>
+
+<h2>Completion and Assessment</h2>
+<div class="callout warning">
+  This module is graded on completion. Submit your answers to the 4 questions on E3 before
+  <strong>Sunday, December 6, 23:59</strong>. You'll receive full credit for completing all questions;
+  partial credit is not available. The questions are based on the readings and the framing video,
+  so doing the readings first will make them straightforward.
+</div>
+
+<p><a href="{{ '/calendar/' | relative_url }}">&larr; Back to Calendar</a></p>

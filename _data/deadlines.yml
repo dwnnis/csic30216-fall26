@@ -13,6 +13,11 @@
 #   due_text: "Week 3 — end of Monday"
 #   url: "/project/team-formation/"
 
+- title: "Week 13 Self-paced Module Response"
+  date: "2026-12-06"
+  due_text: "Week 13 — <strong>Sunday, 23:59</strong>"
+  url: "https://e3p.nycu.edu.tw/mod/quiz/view.php?id=259630"
+
 - title: "Week 13 Lab"
   date: "2026-12-02"
   due_text: "Week 13 — <strong>end of Wednesday</strong>"

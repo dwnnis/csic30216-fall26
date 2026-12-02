@@ -166,6 +166,7 @@
   lab: "Minimum viable agent"
   lab_url: "/labs/week13/"
   self_paced: "How engineers use agents in production"
+  self_paced_url: "/self-paced/week13/"
   assigned: ""
   due: '<a href="/assignments/a2/">Assignment 2</a> (12%, due Dec 4)'
 
