@@ -173,12 +173,12 @@
 - week: 14
   date: "Dec 7"
   status: normal
-  topic: "Guest Lecture (TBA)"
+  topic: "Code is no longer the bottleneck (Guest Lecture: Steven Shen, CEO @ JidouAI)"
   topic_url: ""
   slides_url: ""
   lab: "(No lab for the week)"
   lab_url: ""
-  self_paced: ""
+  self_paced: "(No self-paced module for the week)"
   assigned: ""
   due: ""
 
