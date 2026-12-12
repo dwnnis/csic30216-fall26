@@ -1,0 +1,19 @@
+# ─────────────────────────────────────────────────────────────
+# "How We Use AI" class blog — one entry per published post.
+# Listed on /blog/ in the order written here.
+#
+# To publish a post:
+#   1. Copy pages/blog/_post-template.html to pages/blog/<slug>.html
+#      and paste the post in (set title, author and permalink /blog/<slug>/).
+#   2. Add an entry below with url: "/blog/<slug>/".
+#
+# author: name, initials or "Anonymous" — whatever the student chose.
+# language: "English" or "中文" (Traditional Chinese).
+# url: leave blank to list the post without a link.
+# ─────────────────────────────────────────────────────────────
+
+# - title: "How I use Claude Code to review my own PRs before my teammates do"
+#   author: "Anonymous"
+#   language: "English"
+#   url: "/blog/review-my-own-prs/"
+#   summary: "One sentence on what the reader gets."

@@ -12,62 +12,188 @@ permalink: /project/cp3/
 </div>
 
 <div class="callout">
-  <strong>Due: Week 15, December 14th</strong> — submitted to E3 by start of class. Weight: 12%.
+  <strong>Due: Thursday, December 24, end of day (23:59)</strong> — submitted to E3. Weight: 12%.
+  <br>
+  <strong>Your poster is due earlier</strong> (and, if you bring one, your demo or demo video): it must be ready for the
+  <a href="{{ '/project/final-presentation/' | relative_url }}">Final Presentation</a> on Monday, December 21.
 </div>
 
 <h2>Overview</h2>
 <p>
-  CP3 closes Phase 3 and is the last major team submission before final presentations.
+  CP3 closes Phase 3. It is your team's <strong>final report</strong>: one complete written account
+  of the project, from the problem to what you would do differently. It is due three days after the
+  Final Presentation, at the end of finals week, so you can finish writing after you have presented. Those three days are for
+  the report, not for new features: the version of the tool you report on is the one you demo on
+  December 21.
+</p>
+<p>
+  <strong>CP3 is the last submission of the semester.</strong> The demo video and the peer
+  evaluation, previously listed as separate &ldquo;Final Deliverables&rdquo;, are now part of CP3
+  and due at the same time. Nothing is due after CP3.
 </p>
 
 <h2>What to Submit</h2>
 <ol>
-  <li><strong>Refined prototype</strong> — the version you will demo in Week 16. It must be stable, running, and tested. If it requires setup, the setup must be documented clearly enough that someone who has never seen your project can run it.</li>
   <li>
-    <strong>Full evaluation report</strong> — outcome evidence that your tool reduces the
-    collaboration problem you identified. &ldquo;Users said they liked it&rdquo; is not outcome
-    evidence. &ldquo;Users completed the primary task 40% faster&rdquo; or &ldquo;users no longer
-    needed to re-explain context at handoff&rdquo; is outcome evidence. Be honest about
-    limitations — an evaluation section that only reports positive results is less credible, not
-    more impressive.
-  </li>
-  <li><strong>Poster</strong> — ready for the Week 16 station. Must clearly state the collaboration problem, describe the tool in one sentence, and make key evaluation evidence visible. Visitors should be able to understand what your project is and why it matters in 30 seconds.</li>
-  <li>
-    <strong>Full final report</strong> — a complete written account of the project with four
-    required sections:
+    <strong>Full final report</strong> (one PDF) — a complete written account of the project with
+    four required sections:
     <ul>
-      <li><strong>Technical section:</strong> what you built, how it works, key architectural decisions</li>
-      <li><strong>Design section:</strong> the user experience decisions and what shaped them</li>
-      <li><strong>Evaluation section:</strong> what evidence you collected, what it shows, and what you would test if you had more time</li>
-      <li><strong>Team process section:</strong> how the team worked, what the collaboration structure looked like in practice, and a retrospective — what went well, what did not, and three specific things you would do differently</li>
+      <li><strong>Technical section:</strong> what you built, how it works, key architectural
+        decisions. If your tool uses AI: which approach you chose (one prompt, prompt + context,
+        a workflow or an agent) and why, what the model decides and what your code decides, and
+        what users see when the AI is wrong, slow or unavailable</li>
+      <li><strong>Design section:</strong> the user experience decisions and what shaped them,
+        including what you learned from user testing and what changed in Phase 3</li>
+      <li>
+        <strong>Evaluation section:</strong> what evidence you collected, what it shows, and what
+        you would test if you had more time. It must show <strong>outcome evidence</strong> that
+        your tool reduces the collaboration problem you identified. &ldquo;Users said they liked
+        it&rdquo; is not outcome evidence. &ldquo;Users completed the primary task 40%
+        faster&rdquo; or &ldquo;users no longer needed to re-explain context at handoff&rdquo; is
+        outcome evidence. Be honest about limitations — an evaluation section that only reports
+        positive results is less credible, not more impressive. If your tool uses AI, include your
+        prompt test suite results on the final version
+      </li>
+      <li><strong>Team process section:</strong> how the team worked, what the collaboration
+        structure looked like in practice, who did what (including who wrote which part of this
+        report), and a retrospective — what went well, what did not, and three specific things
+        you would do differently</li>
     </ul>
+    The report ends with an <strong>appendix of links</strong>: your repository and the commit you
+    demoed, your README, <code>DECISIONS.md</code>, and anything else you cite.
   </li>
-  <li><strong>Handoff README</strong> — a new engineer should be able to clone your repository and run the project without asking anyone a question. If they would need to ask, the README is not complete.</li>
-  <li><strong>DECISIONS.md</strong> — complete through Phase 3. Must include entries for all significant decisions made during Phase 3, including refinement decisions made after CP2 feedback.</li>
-  <li><strong>Demo rehearsal artifact</strong> — a DECISIONS.md entry confirming that all four team members ran the demo successfully during the Week 15 rehearsal session, and listing any issues found and fixed.</li>
-  <li><strong>GitHub contributor graph</strong> — confirming that all four team members meet the minimum verifiable collaboration outcomes for CP3.</li>
+  <li><strong>Refined prototype</strong> — the version you demo at the Final Presentation, on
+    <code>main</code>. It must be stable, running, and tested. Link the commit in your report. If you
+    fix anything after December 21, list it in the report.</li>
+  <li><strong>Handoff README</strong> — a new engineer should be able to clone your repository and
+    run the project without asking anyone a question. If they would need to ask, the README is not
+    complete. API keys are set as environment variables: the README names the variable, never a key.</li>
+  <li><strong>DECISIONS.md</strong> — complete through Phase 3. Must include entries for all
+    significant decisions made during Phase 3, including refinement decisions made after CP2
+    feedback.</li>
+  <li><strong>GitHub contributor graph</strong> — a screenshot in your report, taken on submission
+    day, confirming that all four team members meet the minimum verifiable collaboration outcomes
+    for CP3 (below).</li>
+  <li><strong>5-minute demo video</strong> — a recorded video of your project with this structure:
+    <ul>
+      <li><strong>0:00–0:30:</strong> The collaboration problem and who specifically has it</li>
+      <li><strong>0:30–2:00:</strong> A live demo of two people using the tool simultaneously — not a screencast of one person clicking through features</li>
+      <li><strong>2:00–3:30:</strong> Evaluation evidence — what data shows the tool actually reduces the collaboration problem?</li>
+      <li><strong>3:30–4:30:</strong> What your team would do differently if you started again</li>
+    </ul>
+    Include the video file in the zip, or a streaming link that works for anyone with the link.
+    Tip: record it before December 21 and it can also serve as your backup video at the Final Presentation.
+  </li>
 </ol>
+<p>
+  The prototype, README and <code>DECISIONS.md</code> are checked in your repository through the
+  link; you don't upload them separately. Your <strong>poster</strong> and <strong>live demo</strong> (optional)
+  are part of the <a href="{{ '/project/final-presentation/' | relative_url }}">Final
+  Presentation</a>, not of the CP3 submission.
+</p>
+
+<h2>The Final Presentation (graded separately, 5%)</h2>
+<p>
+  Your poster (required) and a live demo or demo video (optional, strongly encouraged) are
+  presented on Monday, December 21. It is graded separately from CP3. Each student needs to
+  <strong>be there</strong> when the course staff visit your group and to vote for the top three
+  other groups; as a team, you <strong>present the work clearly and fluently</strong> and
+  <strong>answer the staff's questions</strong>, graded together as one team score.
+  Details: <a href="{{ '/project/final-presentation/' | relative_url }}">Final Presentation</a>.
+</p>
+
+<h2>Minimum Verifiable Collaboration Outcomes (per student)</h2>
+<p>By CP3, each of you individually needs:</p>
+<ul>
+  <li>at least <strong>1 additional merged PR with substantive code</strong> since CP2</li>
+  <li>at least <strong>1 PR that completed a full revision cycle</strong>: changes requested &rarr; updated &rarr; approved</li>
+  <li>to have been <strong>code steward at least twice in total</strong>, recorded in <code>DECISIONS.md</code></li>
+</ul>
+
+<h2>Peer Evaluation (2%, individual)</h2>
+<p>
+  <strong>Due with CP3: Thursday, December 24, end of day (23:59).</strong> Each of you, individually and
+  anonymously, evaluates your three teammates on the peer evaluation form on E3. It is tied to
+  observable, specific behaviours — not personality or effort. For each teammate:
+</p>
+<ul>
+  <li>Did this person contribute substantive code to the project? (yes / partially / no — point to specific merged PRs)</li>
+  <li>Did they engage genuinely as code steward when it was their turn? (yes / partially / no — point to specific PR comments they left)</li>
+  <li>One sentence: the most valuable specific contribution this person made across the whole project</li>
+</ul>
+<p>
+  Your teammates cannot see your individual responses — only aggregate patterns are shared, and
+  only after final grades are submitted. The peer evaluation is graded separately from the team's
+  CP3 score.
+</p>
+
+<h2>How CP3 Is Graded</h2>
+<p>
+  CP3 is worth <strong>100 points</strong> (12% of the course grade): <strong>55</strong> for the
+  report, <strong>35</strong> for the repository and how your team worked in Phase 3, and
+  <strong>10</strong> for the demo video.
+  Each criterion is graded on four levels (Strong, Solid, Developing, Not yet) according to the
+  evidence we find. The full rubric, with the level descriptions, will be published after grading.
+</p>
+<div class="table-scroll">
+<table class="grading-table">
+  <thead>
+    <tr><th>Criterion</th><th>Points</th><th>What we look for</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Technical section</strong></td><td>15</td><td>A reader understands what you built and why it is built that way, including how the AI is used and what happens when it fails</td></tr>
+    <tr><td><strong>Design section</strong></td><td>8</td><td>Design decisions explained by what shaped them, including user testing and Phase 3 changes</td></tr>
+    <tr><td><strong>Evaluation section</strong></td><td>20</td><td>Outcome evidence, a method a reader can follow, results that include what didn't work, and honest limitations</td></tr>
+    <tr><td><strong>Team process and retrospective</strong></td><td>12</td><td>How you really worked, backed by your repository, and three things you would do differently that another team could act on</td></tr>
+    <tr><td><strong>Refined prototype and handoff README</strong></td><td>12</td><td>A fresh clone runs by following only the README; the tests pass on <code>main</code></td></tr>
+    <tr><td><strong><code>DECISIONS.md</code> through Phase 3</strong></td><td>8</td><td>Phase 3 decisions, including changes after CP2 feedback, recorded as you made them</td></tr>
+    <tr><td><strong>Phase 3 collaboration</strong></td><td>15</td><td>All four members contributed in Phase 3, and review led to real changes</td></tr>
+    <tr><td><strong>Demo video</strong></td><td>10</td><td>Follows the structure above; shows two people using the tool at the same time; the evidence part shows data, not claims</td></tr>
+  </tbody>
+</table>
+</div>
+<p>
+  <strong>We grade evidence, not claims.</strong> We open the links in your report and compare
+  them with what you wrote.
+</p>
+
+<h2>Key Dates</h2>
+<div class="table-scroll">
+<table class="grading-table">
+  <thead>
+    <tr><th>When</th><th>What</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Now</td><td>Agree who writes which section, and by when</td></tr>
+    <tr><td><strong>Thu, Dec 17, end of day</strong></td><td>Poster (A2) printed at the department print shop, fees covered (see <a href="{{ '/project/final-presentation/' | relative_url }}">Final Presentation</a>)</td></tr>
+    <tr><td><strong>Mon, Dec 21, 10:10&ndash;12:00</strong></td><td><strong>Final Presentation:</strong> poster, plus a demo or demo video (optional, strongly encouraged)</td></tr>
+    <tr><td><strong>Thu, Dec 24, end of day (23:59)</strong></td><td><strong>CP3 due</strong>, with the demo video, and each student&rsquo;s peer evaluation. Nothing is due after this</td></tr>
+  </tbody>
+</table>
+</div>
 
 <h2>Timing Warning</h2>
 <div class="callout warning">
-  CP3 is due Week 15 — the guest lecture week. The final report requires contributions from all
-  four team members and consistently takes longer than teams expect. Begin coordinating the report
-  no later than Week 13. The team should agree on a writing schedule before anyone starts building
-  new features in Phase 3.
+  The final report requires contributions from all four team members and consistently takes longer
+  than teams expect. Agree now who writes which section, and by when. Plan to have a full draft
+  <strong>before</strong> the Final Presentation on December 21: the three days after it are for
+  finishing, not starting. Team checkpoints do not accept late submissions.
 </div>
 
 <h2>What Happens After CP3</h2>
 <p>
-  The instructor will provide written feedback on your final report before Week 16. This feedback
-  will identify the strongest sections and flag anything that needs clarification or strengthening
-  before the final presentation.
+  CP3 closes the semester: there is nothing else to submit. The course staff grade CP3 and return
+  written feedback, identifying the strongest sections and what could have been stronger.
 </p>
 
 <h2>Submission</h2>
 <p>
-  Submit one zip file per group to E3 under &ldquo;CP3&rdquo; by the start of class on December
-  14th. File name: <code>GroupXX_CP3</code>. The zip should contain all deliverables listed above
-  plus a plain text file with the link to your GitHub repository.
+  Submit one zip file per group to E3 under &ldquo;CP3&rdquo; by the end of the day (23:59) on
+  Thursday, December 24. File name: <code>GroupXX_CP3</code>. The zip contains your final report
+  as one PDF (<code>GroupXX_CP3_report.pdf</code>), your demo video (<code>GroupXX_DemoVideo</code>,
+  or a streaming link in a text file), and a plain text file with the link to your GitHub
+  repository. If the video makes the zip too large for E3, use a streaming link. Each student also
+  submits the peer evaluation form on E3 by the same deadline.
 </p>
 
 <p><a href="{{ '/project/' | relative_url }}">&larr; Back to Final Project</a></p>

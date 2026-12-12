@@ -22,12 +22,19 @@
 
 - id: "A3"
   number: 3
-  slug: ""
-  title: "Engineering Decision Portfolio"
+  slug: "a3"
+  title: "Three Things I Learned"
   weight: "10%"
-  due: "Week 15 — Dec 14, start of class"
-  description: "This is a assignment that asks you to reflect on the engineering decisions you made during the semester. The decisions can come from assignments, the project, or your own independent AI use. You will need actual artifacts (e.g., the prompt, test case(s),  paragraph(s) from your DECISIONS.md, PR comment, or code snippet) to supplement your writings."
+  due: "Wed, Dec 30, end of day"
+  description: "Pick three things you learned this semester, from the lectures, labs, assignments, self-paced modules or the team project. For each one, describe it, show evidence from your own work (a PR, commit, prompt and output, DECISIONS.md entry, lab submission or screenshot), say what you would do differently now, and reflect on how your thinking changed."
   # "Three decision entries with actual artifacts. Span constraint: at least one from A1 or A3, one from the project, one from Weeks 9–15. At least one entry must involve overriding or correcting AI output."
+
+- id: "Bonus"
+  slug: "bonus"
+  title: "Bonus Assignment: Write for the \"How We Use AI\" Class Blog (Optional)"
+  weight: "Up to +2 points"
+  due: "Wed, Dec 30, end of day"
+  description: "Optional. Write one post (400–800 words, Mandarin or English) for the class blog \"How We Use AI\": one moment that changed how you use AI, something a reader could try, use or avoid, and how you used AI to write the post. Points are awarded only for a published post."
 
 # - id: "Essay"
 #   slug: "essay"
@@ -45,7 +52,7 @@
 
 - id: "Surveys"
   slug: ""
-  title: "Check-in Surveys (4 surveys)"
+  title: "Check-in Surveys (3 surveys)"
   weight: "3%"
-  due: "Baseline Wk 1 | T1 Wk 9 | T2 Wk 13 | Post Wk 16"
-  description: "Four course experience check-ins across the semester. Graded on completion."
+  due: "Baseline Wk 1 | T1 Wk 9 | Class Exit Survey Dec 30"
+  description: "Three course experience check-ins across the semester: a baseline, a mid-term check-in, and a Class Exit Survey at the end. Graded on completion."

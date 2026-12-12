@@ -1,0 +1,60 @@
+---
+layout: default
+title: How We Use AI
+permalink: /blog/
+---
+
+<div class="page-header">
+  <h1>How We Use AI</h1>
+  <p class="page-subtitle">A class blog by the students of {{ site.course_code }} &middot; {{ site.course_semester }}</p>
+</div>
+
+<h2>About This Blog</h2>
+<p>
+  In {{ site.course_semester }}, the students of <em>{{ site.course_name }}</em> spent a semester
+  building software with AI in the loop: writing and testing prompts, building small agents,
+  reviewing AI-written code, and shipping a team project in which every decision about what to
+  accept from the AI, and what to override, was theirs to make and to record.
+</p>
+<p>
+  This blog documents how we use AI, and how we learned to use it, <strong>as of the end of
+  2026</strong>. The tools will change quickly. We think the lessons about judgment will last
+  longer: when to trust an output, how to check it, how to say precisely what you want, and how
+  to work with a team when everyone has an AI assistant.
+</p>
+<p>Each post is one student&rsquo;s experience, written in English or Mandarin, and covers three things:</p>
+<ul>
+  <li><strong>Something they learned about using AI:</strong> one real moment that changed how they work, with what they expected, what actually happened, and what they do differently now</li>
+  <li><strong>Something to share:</strong> a tool, a workflow, a prompt or a mistake to avoid, described in enough detail for you to try it</li>
+  <li><strong>How the post was written:</strong> how the author used AI to write it, or that they didn&rsquo;t</li>
+</ul>
+<p>
+  We wrote these for other students, developers and teachers. Every post says where its idea has
+  limits, so read them as one person&rsquo;s experience, not as rules. Authors chose how to be
+  credited: by name, by initials, or anonymously.
+</p>
+
+<h2>Posts</h2>
+{% assign posts = site.data.blog_posts %}
+{% if posts and posts.size > 0 %}
+<div class="assignment-list">
+  {% for p in posts %}
+  <div class="assignment-item">
+    <div class="assignment-item-title">
+      {% if p.url != "" and p.url %}
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      {% else %}
+        {{ p.title }}
+      {% endif %}
+    </div>
+    <div class="assignment-meta">By {{ p.author }}{% if p.language %} &middot; {{ p.language }}{% endif %}</div>
+    {% if p.summary %}<div class="assignment-desc">{{ p.summary }}</div>{% endif %}
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<div class="callout note">
+  Posts will be published here after the semester ends. Students in the course: see the
+  <a href="{{ '/assignments/bonus/' | relative_url }}">bonus assignment</a> to contribute one.
+</div>
+{% endif %}

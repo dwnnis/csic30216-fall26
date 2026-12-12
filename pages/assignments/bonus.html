@@ -1,0 +1,186 @@
+---
+layout: default
+title: Bonus Assignment
+permalink: /assignments/bonus/
+---
+
+{% assign a = site.data.assignments | where: "id", "Bonus" | first %}
+
+<div class="page-header">
+  <h1>{{ a.title }}</h1>
+  <p class="page-subtitle">{{ a.weight }} &middot; Due: {{ a.due }}</p>
+</div>
+
+<div class="callout warning">
+  <strong>Optional.</strong> <strong>Individual.</strong>
+  <strong>Worth:</strong> up to <strong>2 extra points</strong> on your final course grade.
+  <strong>Due:</strong> Wednesday, December 30, end of day, on <a href="{{ site.course_platform }}">E3</a>.
+  <strong>Length:</strong> 400&ndash;800 words, plus examples.
+  <strong>Language:</strong> Mandarin (Traditional Chinese) or English.
+  <strong>File:</strong> <code>StudentID_Bonus.pdf</code> (or <code>.md</code>).
+</div>
+
+<p>
+  At the end of the semester, we will publish a <strong>class blog: <a href="{{ '/blog/' | relative_url }}">&ldquo;How We Use AI&rdquo;</a></strong>,
+  a collection of posts by students in this course. Each post is one person&rsquo;s experience:
+  something they learned about using AI, and something others can try. We&rsquo;d like the blog to
+  be useful to people outside the class too: other students, developers and teachers.
+</p>
+<p>
+  This bonus is your chance to write one of those posts. It&rsquo;s <strong>completely
+  optional</strong>: you lose nothing by skipping it. But if you take part, <strong>your post will
+  be published on the blog</strong>: the bonus points are for a published post.
+</p>
+
+<h2>What to Write</h2>
+<p>
+  One post that covers three things. It can come from this course, or from anywhere else you use AI.
+</p>
+<div class="callout note">
+  <strong>You don&rsquo;t need to label them &ldquo;Part 1&rdquo;, &ldquo;Part 2&rdquo; and
+  &ldquo;Part 3&rdquo; in your post.</strong> Write it the way a blog post reads naturally; just make
+  sure all three are there.
+</div>
+
+<h3>Part 1: Something I Learned About Using AI</h3>
+<p>
+  Tell the story of <strong>one moment that changed how you use AI</strong>. Keep it to one moment,
+  and include:
+</p>
+<ul>
+  <li><strong>The situation:</strong> what you were trying to do, and with which AI tool</li>
+  <li><strong>What you expected</strong> to happen</li>
+  <li><strong>What actually happened</strong></li>
+  <li><strong>What you do differently now</strong></li>
+</ul>
+<p><strong>Examples of the kind of learning we mean:</strong></p>
+<div class="table-scroll">
+<table class="grading-table">
+  <thead>
+    <tr><th>Too general</th><th>Specific enough</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>&ldquo;AI makes mistakes, so check its work&rdquo;</td>
+      <td>&ldquo;Claude wrote a test for my date parser that passed even though the bug was still there. Now I make sure a test fails before the fix, then passes after it&rdquo;</td>
+    </tr>
+    <tr>
+      <td>&ldquo;AI is good for studying&rdquo;</td>
+      <td>&ldquo;Before an exam I asked ChatGPT to quiz me, and it marked one of my wrong answers as right. Now I ask it to explain <em>why</em> an answer is right, and check that against my notes&rdquo;</td>
+    </tr>
+    <tr>
+      <td>&ldquo;AI helps with teamwork&rdquo;</td>
+      <td>&ldquo;Our team pasted meeting notes into one AI chat to write the to-do list, and it silently dropped a task nobody had volunteered for. Now one of us reads the list against the notes before we share it&rdquo;</td>
+    </tr>
+    <tr>
+      <td>&ldquo;Prompting matters&rdquo;</td>
+      <td>&ldquo;Asking for &lsquo;a summary&rsquo; gave me five vague bullet points. Asking for &lsquo;the three decisions we made, who owns each, and the deadline&rsquo; gave me something I could send&rdquo;</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<h3>Part 2: Something I Want to Share</h3>
+<p>Something a reader could <strong>try, use or avoid</strong>. For example:</p>
+<ul>
+  <li><strong>A tool you built,</strong> or one you use: what it does and how to try it</li>
+  <li><strong>A workflow:</strong> how you use AI for coding, writing, studying or working in a team, step by step</li>
+  <li><strong>A prompt or technique</strong> that works well, with an example of its output</li>
+  <li><strong>A mistake to avoid:</strong> what happened, and what you do now</li>
+</ul>
+<p>
+  <strong>Describe it in enough detail that a reader could follow it.</strong> That is all that is
+  required: you do <strong>not</strong> need to attach anything.
+</p>
+<p>
+  That said, materials make a post much easier to follow, so we warmly encourage you to include
+  some if you have them, for example:
+</p>
+<ul>
+  <li>a <strong>GitHub repository</strong>, or a specific file or pull request</li>
+  <li>a link to a <strong>deployed tool</strong> readers can try</li>
+  <li><strong>screenshots</strong>, or a short <strong>video</strong> or GIF</li>
+  <li>the <strong>prompt</strong> you used and the output you got</li>
+  <li>a <strong>code snippet</strong></li>
+  <li><strong>reference pages</strong> you found useful (documentation, articles)</li>
+</ul>
+<p>
+  If you include links, they must be <strong>public</strong> and should still work after the
+  semester. If your repository is private or belongs to your team, ask your team first, or use
+  screenshots instead.
+</p>
+
+<h3>Part 3: How I Wrote This Post</h3>
+<p>
+  <strong>At the end of your post, as part of what is published,</strong> write 2&ndash;4 sentences
+  on how you used AI to write it. For example: which tool you used, for what (an outline,
+  translation, editing your wording, checking a code snippet), and what you changed or didn&rsquo;t
+  accept. If you didn&rsquo;t use AI, say so.
+</p>
+<p>
+  Readers of a blog about using AI will be curious how each post was made, so this part is
+  published with your post. You may use AI to help; the experience and the idea must be yours.
+</p>
+
+<h3>Make It a Real Post</h3>
+<ul>
+  <li>A <strong>title</strong> that says what the reader gets (&ldquo;How I use Claude Code to review my own PRs before my teammates do&rdquo;)</li>
+  <li>A short <strong>opening</strong> that says who it is for</li>
+  <li><strong>Honest limits:</strong> when your tip doesn&rsquo;t work, or what you&rsquo;re still unsure about</li>
+</ul>
+
+<h2>How It Is Graded</h2>
+<p>
+  You get <strong>2 points</strong> if your post meets all five criteria below, <strong>1
+  point</strong> if it meets at least three, and <strong>0</strong> otherwise. Every post that earns
+  points is published. Posts in Mandarin and English are graded the same way.
+</p>
+<div class="table-scroll">
+<table class="grading-table">
+  <thead>
+    <tr><th>Criterion</th><th>Meets it when&hellip;</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>1. Specific</strong></td><td>Part 1 is about one real moment, with what you expected, what happened and what you do now; Part 2 shares one clear thing, not general advice (&ldquo;AI saves time&rdquo;)</td></tr>
+    <tr><td><strong>2. Useful to a reader</strong></td><td>A reader could try, use or avoid something because of it, without asking you questions</td></tr>
+    <tr><td><strong>3. Concrete</strong></td><td>It gives enough detail for a reader to picture or follow what you did: specific steps, a prompt, an example of what happened. Materials such as links or screenshots help, but a clear, detailed description meets this criterion on its own</td></tr>
+    <tr><td><strong>4. Honest</strong></td><td>It says where the idea has limits, or what didn&rsquo;t work</td></tr>
+    <tr><td><strong>5. Ready to publish</strong></td><td>It has a title, reads clearly, is 400&ndash;800 words, says how you used AI to write it, any links it has work, and it contains nothing private (see below)</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Publishing and Privacy</h2>
+<ul>
+  <li>
+    <strong>Submitting means you agree to publication.</strong> The bonus counts only for a post
+    that is published on the class blog, so only submit if you are happy for it to be public.
+  </li>
+  <li>
+    <strong>You choose how you are credited:</strong> your name, your initials, or anonymous. Say
+    which at the top of your submission. (If you want to be anonymous, check that your links,
+    screenshots and repository names don&rsquo;t show your name or username.)
+  </li>
+  <li>We may <strong>edit lightly</strong> for length and clarity, and we will ask before changing your meaning.</li>
+  <li>
+    <strong>Don&rsquo;t include:</strong> API keys or passwords, private messages, other
+    people&rsquo;s names or work without their permission, or anything from your team&rsquo;s
+    repository that your team hasn&rsquo;t agreed to share.
+  </li>
+  <li><strong>Don&rsquo;t describe AI use that broke another course&rsquo;s rules.</strong> The blog is public.</li>
+</ul>
+
+<h2>Before You Submit</h2>
+<ul>
+  <li>A title</li>
+  <li>One real moment that changed how you use AI (situation, what you expected, what happened, what you do now)</li>
+  <li>Something a reader could try, use or avoid, described in enough detail to follow</li>
+  <li>Any links you include are public and work</li>
+  <li>The limits of your idea</li>
+  <li>How you used AI to write the post</li>
+  <li>How you want to be credited (name, initials or anonymous), knowing the post will be published</li>
+  <li>Nothing private</li>
+  <li>Uploaded to <a href="{{ site.course_platform }}">E3</a> as <code>StudentID_Bonus.pdf</code> (or <code>.md</code>)</li>
+</ul>
+
+<p><a href="{{ '/assignments/' | relative_url }}">&larr; Back to Assignments</a></p>

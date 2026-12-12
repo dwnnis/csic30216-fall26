@@ -192,16 +192,16 @@
   lab_url: ""
   self_paced: "Super-alignment research and open problems"
   assigned: ""
-  due: "Assignment 3 (10%) | CP3 (12%) | T2 Survey"
+  due: 'Poster printed by <strong>Thu, Dec 17</strong> (<a href="/project/final-presentation/">details</a>)'
 
 - week: 16
   date: "Dec 21"
   status: normal
-  topic: "Final Presentations"
+  topic: "Final Presentation"
   topic_url: ""
   slides_url: ""
-  lab: "Lightning talks + poster/demo session"
-  lab_url: ""
+  lab: "Poster and demo session (5%)"
+  lab_url: "/project/final-presentation/"
   self_paced: ""
   assigned: ""
-  due: "Video | Peer eval | Post-Course Survey"
+  due: '<a href="/project/cp3/">CP3</a> (12%, with demo video and peer eval, due Dec 24) | Class Exit Survey (due Dec 30) | <a href="/assignments/a3/">Assignment 3</a> (10%, due Dec 30) | <a href="/assignments/bonus/">Bonus blog post</a> (optional, due Dec 30)'

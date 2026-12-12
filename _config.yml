@@ -54,6 +54,16 @@ baseurl:   ""
 plugins:
   - jekyll-feed
 
+# Not built into the site. (Setting this replaces Jekyll's defaults, so they are listed too.)
+# "Final Submission EOS" holds source drafts whose HTML shares permalinks with pages/project/.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .bundle
+  - "Final Submission EOS"
+
 # Navigation pages — controls sidebar order
 nav_pages:
   - title: "Home"
@@ -68,3 +78,6 @@ nav_pages:
     url:   "/project"
   - title: "Resources"
     url:   "/resources"
+  # Hidden until posts are published — /blog/ is linked only from the bonus assignment page.
+  # - title: "How We Use AI"
+  #   url:   "/blog"

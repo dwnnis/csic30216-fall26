@@ -1,0 +1,24 @@
+---
+layout: default
+title: "Post title"
+author: "Author name, initials or Anonymous"
+permalink: /blog/post-slug/
+---
+{% comment %}
+  Template for one "How We Use AI" post. Files starting with "_" are not
+  published, so this one stays hidden. Copy it to pages/blog/<slug>.html,
+  fill in the front matter above, paste the post below, and add a matching
+  entry to _data/blog_posts.yml.
+{% endcomment %}
+
+<div class="page-header">
+  <h1>{{ page.title }}</h1>
+  <p class="page-subtitle">By {{ page.author }} &middot; How We Use AI &middot; {{ site.course_code }} {{ site.course_semester }}</p>
+</div>
+
+<p>Post body goes here.</p>
+
+<h2>How I wrote this post</h2>
+<p>The author's 2–4 sentences on how they used AI to write the post.</p>
+
+<p><a href="{{ '/blog/' | relative_url }}">&larr; Back to How We Use AI</a></p>
