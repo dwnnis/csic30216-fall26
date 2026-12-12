@@ -4,13 +4,15 @@
 # ─────────────────────────────────────────────────────────────
 
 - date: "Dec 12"
-  text: 'End-of-semester updates: <a href="/project/cp3/">CP3</a> is now due <strong>Thursday, December 24, end of day (23:59)</strong> and now includes the 5-minute demo video and each student''s peer evaluation (nothing is due after CP3). The <a href="/project/final-presentation/">Final Presentation</a> is a poster and demo session on <strong>Monday, December 21, 10:10–12:00</strong> (no lightning talks); print your A2 poster at the department print shop by <strong>Thursday, December 17</strong> for the fees to be covered. Also new: <a href="/assignments/a3/">Assignment 3</a> and the optional <a href="/assignments/bonus/">bonus blog post</a>, both due <strong>Wednesday, December 30</strong>. The T2 and post-course surveys are replaced by one <strong>Class Exit Survey</strong>, also due <strong>Wednesday, December 30</strong>.'
+  text: '<strong>End-of-semester project updates</strong>: <a href="/project/cp3/">CP3</a> is now due <strong>Thursday, December 24, end of day (23:59)</strong> and now includes the 5-minute demo video and each student''s peer evaluation (nothing is due after CP3). The <a href="/project/final-presentation/">Final Presentation</a> is a poster and demo session on <strong>Monday, December 21, 10:10–12:00</strong> (no lightning talks); print your A2 poster at the department print shop by <strong>Thursday, December 17</strong> for the fees to be covered. '
+- date: "Dec 12"
+  text: '<strong>End-of-semester assignments updates</strong>: <a href="/assignments/a3/">Assignment 3</a> and the optional <a href="/assignments/bonus/">bonus blog post</a>, both due <strong>Wednesday, December 30</strong>. The T2 and post-course surveys are replaced by one <strong>Class Exit Survey</strong>, also due <strong>Wednesday, December 30</strong>.'
 
-- date: "Nov 19"
-  text: '<a href="/project/cp2/">CP2</a> has been updated: the grading info is now posted, the walking skeleton and merge day sessions are combined into one <a href="/project/team-sessions/">Walking Skeleton and Merge Day</a> guide (both done before you submit CP2, no fixed weeks), and a <a href="https://e3p.nycu.edu.tw/mod/supervideo/view.php?id=255931">CP2 guidance video</a> is now available. Reminder: CP2 is due <strong>Sunday, November 29th</strong>.'
+# - date: "Nov 19"
+#   text: '<a href="/project/cp2/">CP2</a> has been updated: the grading info is now posted, the walking skeleton and merge day sessions are combined into one <a href="/project/team-sessions/">Walking Skeleton and Merge Day</a> guide (both done before you submit CP2, no fixed weeks), and a <a href="https://e3p.nycu.edu.tw/mod/supervideo/view.php?id=255931">CP2 guidance video</a> is now available. Reminder: CP2 is due <strong>Sunday, November 29th</strong>.'
 
-- date: "Nov 18"
-  text: '<a href="/assignments/a2/">Assignment 2: Prompt System Design and Test Suite</a> (12%) has been released — due <strong>Friday, December 4th, 23:59</strong>. Two date reminders: <a href="/project/cp2/">CP2</a> is due <strong>Sunday, November 29th</strong> (the Week 12 lab on November 23rd is for peer review, not the submission), and the mid-term check-in survey (T1) is due <strong>Wednesday, November 25th</strong>.'
+# - date: "Nov 18"
+#   text: '<a href="/assignments/a2/">Assignment 2: Prompt System Design and Test Suite</a> (12%) has been released — due <strong>Friday, December 4th, 23:59</strong>. Two date reminders: <a href="/project/cp2/">CP2</a> is due <strong>Sunday, November 29th</strong> (the Week 12 lab on November 23rd is for peer review, not the submission), and the mid-term check-in survey (T1) is due <strong>Wednesday, November 25th</strong>.'
 
 # - date: "Nov 9"
 #   text: "Week 10 material has been updated both here and on E3."
